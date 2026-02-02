@@ -19,5 +19,6 @@
     "node-addon-api": "^8.3.0",
     "spi-device": "^3.1.2"
   },
-  "gypfile": true
+  "gypfile": true,
+  "packageManager": "pnpm@10.28.2"
 }
