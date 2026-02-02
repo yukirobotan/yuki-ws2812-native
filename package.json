@@ -1,0 +1,23 @@
+{
+  "name": "yuki-ws2812-native",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "spi-ws2812.js",
+    "build/Release/yuki_ws2812.node"
+  ],
+  "scripts": {
+    "configure": "node-gyp configure",
+    "build": "node-gyp build",
+    "rebuild": "node-gyp rebuild",
+    "clean": "node-gyp clean"
+  },
+  "dependencies": {
+    "node-addon-api": "^8.3.0",
+    "spi-device": "^3.1.2"
+  },
+  "gypfile": true
+}
